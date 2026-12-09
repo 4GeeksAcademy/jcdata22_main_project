@@ -1,0 +1,3 @@
+---
+alcance: siempre activa
+---
