@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackFlow - Logística de Última Milla para E-commerce</title>
+    <meta name="description" content="TrackFlow es la solución de logística de última milla que resuelve la entrega de paquetes para marcas de e-commerce en Estados Unidos y España.">
+    <meta name="keywords" content="logística, última milla, e-commerce, almacenamiento, envíos">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Schema.org JSON-LD para SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "TrackFlow",
+        "description": "Solución de logística de última milla para e-commerce",
+        "url": "https://trackflow.com",
+        "logo": "https://trackflow.com/logo.png",
+        "foundingDate": "2009",
+        "foundingLocation": "Los Ángeles, California",
+        "areaServed": ["US", "ES"],
+        "numberOfEmployees": "130",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "email": "contacto@trackflow.com"
+        },
+        "address": [
+            {
+                "@type": "PostalAddress",
+                "addressCountry": "US",
+                "addressLocality": "Los Ángeles",
+                "addressRegion": "California"
+            },
+            {
+                "@type": "PostalAddress",
+                "addressCountry": "ES",
+                "addressLocality": "Zaragoza",
+                "addressRegion": "Aragón"
+            }
+        ]
+    }
+    </script>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Header con Navegación -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm" role="banner">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between" aria-label="Navegación principal">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">T</span>
+                </div>
+                <span class="text-xl font-bold text-gray-900">TrackFlow</span>
+            </div>
+            
+            <!-- Menu -->
+            <ul class="hidden md:flex space-x-8 items-center">
+                <li><a href="#caracteristicas" class="text-gray-700 hover:text-blue-600 transition">Características</a></li>
+                <li><a href="#beneficios" class="text-gray-700 hover:text-blue-600 transition">Beneficios</a></li>
+                <li><a href="#comoFunciona" class="text-gray-700 hover:text-blue-600 transition">Cómo Funciona</a></li>
+                <li><a href="#aplicar" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Aplicar Ahora</a></li>
+            </ul>
+            
+            <!-- Menu Mobile -->
+            <a href="#aplicar" class="md:hidden bg-blue-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-700 transition">Aplicar</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-br from-blue-600 to-blue-800 text-white py-20 px-4 sm:px-6 lg:px-8" aria-labelledby="hero-title">
+            <div class="max-w-7xl mx-auto text-center">
+                <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                    La Logística que tu E-commerce Necesita
+                </h1>
+                <p class="text-xl sm:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                    TrackFlow gestiona el inventario, prepara, empaqueta y envía tus pedidos a través de una red de transportistas premium. Tú te enfocas en vender, nosotros en entregar.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="application.html" class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition text-lg" aria-label="Ir al formulario de aplicación">
+                        Solicita tu Espacio
+                    </a>
+                    <a href="#comoFunciona" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition text-lg" aria-label="Desplazarse a la sección Cómo Funciona">
+                        Descubre Más
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Características -->
+        <section id="caracteristicas" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50" aria-labelledby="sec-caracteristicas">
+            <div class="max-w-7xl mx-auto">
+                <h2 id="sec-caracteristicas" class="text-4xl font-bold text-center mb-4 text-gray-900">
+                    Lo que Ofrecemos
+                </h2>
+                <p class="text-xl text-center text-gray-600 mb-16 max-w-3xl mx-auto">
+                    Somos la solución de logística completa para marcas que quieren vender en línea sin preocuparse por la entrega.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <article class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition" aria-labelledby="feature-1">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m0 0l8-4m0 0l8 4m0 0v10l-8 4m0-10L4 17m0 0l8 4m8-4v-10"></path>
+                            </svg>
+                        </div>
+                        <h3 id="feature-1" class="text-xl font-semibold text-gray-900 mb-3">Almacenamiento Integrado</h3>
+                        <p class="text-gray-600">
+                            Dos almacenes estratégicos en Los Ángeles y Zaragoza con visibilidad en tiempo real de tu inventario en ambas ubicaciones.
+                        </p>
+                    </article>
+
+                    <!-- Feature 2 -->
+                    <article class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition" aria-labelledby="feature-2">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path>
+                            </svg>
+                        </div>
+                        <h3 id="feature-2" class="text-xl font-semibold text-gray-900 mb-3">Red de Transportistas</h3>
+                        <p class="text-gray-600">
+                            Conexión con 8 transportistas premium (UPS, FedEx, DHL, MRW, SEUR) para garantizar entregas rápidas y confiables.
+                        </p>
+                    </article>
+
+                    <!-- Feature 3 -->
+                    <article class="bg-white p-8 rounded-lg shadow-md hover:shadow-lg transition" aria-labelledby="feature-3">
+                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                            </svg>
+                        </div>
+                        <h3 id="feature-3" class="text-xl font-semibold text-gray-900 mb-3">Devoluciones Simplificadas</h3>
+                        <p class="text-gray-600">
+                            Gestión integral de devoluciones con aprobación automática, recogida programada e inspección asistida.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Beneficios -->
+        <section id="beneficios" class="py-20 px-4 sm:px-6 lg:px-8 bg-white" aria-labelledby="sec-beneficios">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <!-- Contenido Texto -->
+                    <div>
+                        <h2 id="sec-beneficios" class="text-4xl font-bold mb-6 text-gray-900">
+                            Beneficios Reales para tu Negocio
+                        </h2>
+                        <ul class="space-y-6">
+                            <li class="flex items-start gap-4">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Reduce Costos Operativos</h3>
+                                    <p class="text-gray-600">Automatización de procesos y red optimizada de transportistas reducen gastos de logística en un 20-30%.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Mejora la Experiencia del Cliente</h3>
+                                    <p class="text-gray-600">Seguimiento en tiempo real y entregas puntuales aumentan la satisfacción y reducen devoluciones.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Escala sin Preocupaciones</h3>
+                                    <p class="text-gray-600">Nuestros almacenes y sistemas crecen con tu negocio. Desde 100 hasta 10,000 pedidos diarios.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span class="flex-shrink-0 w-6 h-6 bg-blue-600 text-white rounded-full flex items-center justify-center font-bold text-sm">✓</span>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Visibilidad 24/7</h3>
+                                    <p class="text-gray-600">Dashboards en tiempo real de inventario, entregas y devoluciones. Siempre sabes qué está pasando.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Imagen Placeholder -->
+                    <div class="bg-gradient-to-br from-blue-100 to-blue-50 rounded-lg p-12 flex items-center justify-center min-h-96" aria-label="Ilustración de beneficios de TrackFlow">
+                        <div class="text-center">
+                            <svg class="w-24 h-24 text-blue-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                            <p class="text-gray-600 text-lg">Eficiencia y Velocidad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Cómo Funciona -->
+        <section id="comoFunciona" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50" aria-labelledby="sec-como">
+            <div class="max-w-7xl mx-auto">
+                <h2 id="sec-como" class="text-4xl font-bold text-center mb-4 text-gray-900">
+                    Cómo Funciona TrackFlow
+                </h2>
+                <p class="text-xl text-center text-gray-600 mb-16 max-w-3xl mx-auto">
+                    Un proceso simple y transparente diseñado para facilitarte la vida.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="text-center" aria-labelledby="step-1">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                                1
+                            </div>
+                            <div class="hidden lg:block absolute top-8 left-20 w-20 h-0.5 bg-blue-200"></div>
+                        </div>
+                        <h3 id="step-1" class="text-lg font-semibold text-gray-900 mb-2">Envía tu Inventario</h3>
+                        <p class="text-gray-600">Tus productos llegan a nuestro almacén en LA o Zaragoza y los registramos en el sistema.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="text-center" aria-labelledby="step-2">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                                2
+                            </div>
+                            <div class="hidden lg:block absolute top-8 left-20 w-20 h-0.5 bg-blue-200"></div>
+                        </div>
+                        <h3 id="step-2" class="text-lg font-semibold text-gray-900 mb-2">Recibe Pedidos</h3>
+                        <p class="text-gray-600">Tus clientes compran en línea y nosotros recibimos el pedido automáticamente.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="text-center" aria-labelledby="step-3">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                                3
+                            </div>
+                            <div class="hidden lg:block absolute top-8 left-20 w-20 h-0.5 bg-blue-200"></div>
+                        </div>
+                        <h3 id="step-3" class="text-lg font-semibold text-gray-900 mb-2">Preparamos y Enviamos</h3>
+                        <p class="text-gray-600">Nuestro equipo prepara, empaqueta y coordina el envío con el transportista óptimo.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="text-center" aria-labelledby="step-4">
+                        <div class="mb-6">
+                            <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto text-2xl font-bold">
+                                4
+                            </div>
+                        </div>
+                        <h3 id="step-4" class="text-lg font-semibold text-gray-900 mb-2">Entrega a Domicilio</h3>
+                        <p class="text-gray-600">Tu cliente recibe su pedido a tiempo, y tú tienes seguimiento en tiempo real.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section id="aplicar" class="bg-blue-600 text-white py-16 px-4 sm:px-6 lg:px-8" aria-labelledby="cta-title">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 id="cta-title" class="text-4xl font-bold mb-6">¿Listo para Transformar tu Logística?</h2>
+                <p class="text-xl text-blue-100 mb-8">
+                    Únete a marcas de e-commerce que ya confían en TrackFlow para gestionar sus entregas.
+                </p>
+                <a href="application.html" class="inline-block bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition text-lg" aria-label="Ir al formulario de solicitud">
+                    Solicita tu Espacio Ahora
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-4 sm:px-6 lg:px-8" role="contentinfo">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <!-- Información General -->
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold">T</span>
+                    </div>
+                    <span class="text-lg font-bold text-white">TrackFlow</span>
+                </div>
+                <p class="text-sm text-gray-400">
+                    Solución integral de logística de última milla para e-commerce en Estados Unidos y España.
+                </p>
+            </div>
+
+            <!-- Enlaces Rápidos -->
+            <div>
+                <h3 class="font-semibold text-white mb-4">Enlaces Rápidos</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#caracteristicas" class="text-gray-400 hover:text-blue-400 transition">Características</a></li>
+                    <li><a href="#beneficios" class="text-gray-400 hover:text-blue-400 transition">Beneficios</a></li>
+                    <li><a href="#comoFunciona" class="text-gray-400 hover:text-blue-400 transition">Cómo Funciona</a></li>
+                    <li><a href="application.html" class="text-gray-400 hover:text-blue-400 transition">Aplicar</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacto -->
+            <div>
+                <h3 class="font-semibold text-white mb-4">Contacto</h3>
+                <ul class="space-y-2 text-sm">
+                    <li>
+                        <a href="mailto:contacto@trackflow.com" class="text-gray-400 hover:text-blue-400 transition">
+                            contacto@trackflow.com
+                        </a>
+                    </li>
+                    <li class="text-gray-400">
+                        📍 Los Ángeles, CA · Zaragoza, ES
+                    </li>
+                    <li class="text-gray-400">
+                        Fundada en 2009
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+            <p>&copy; 2026 TrackFlow. Todos los derechos reservados. | <a href="#" class="text-gray-400 hover:text-blue-400 transition">Privacidad</a> | <a href="#" class="text-gray-400 hover:text-blue-400 transition">Términos</a></p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Aplicación - TrackFlow</title>
+    <meta name="description" content="Solicita tu espacio en TrackFlow y comienza a gestionar tu logística de última milla hoy.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Header con Navegación -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm" role="banner">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between" aria-label="Navegación principal">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2 hover:opacity-80 transition" aria-label="Volver a inicio">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">T</span>
+                </div>
+                <span class="text-xl font-bold text-gray-900">TrackFlow</span>
+            </a>
+            
+            <!-- Menu -->
+            <ul class="hidden md:flex space-x-8 items-center">
+                <li><a href="index.html#caracteristicas" class="text-gray-700 hover:text-blue-600 transition">Características</a></li>
+                <li><a href="index.html#beneficios" class="text-gray-700 hover:text-blue-600 transition">Beneficios</a></li>
+                <li><a href="index.html#comoFunciona" class="text-gray-700 hover:text-blue-600 transition">Cómo Funciona</a></li>
+                <li><a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Volver</a></li>
+            </ul>
+            
+            <!-- Menu Mobile -->
+            <a href="index.html" class="md:hidden text-gray-700 hover:text-blue-600 transition text-sm">Volver</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+        <!-- Page Header -->
+        <div class="text-center mb-12">
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
+                Solicita tu Espacio en TrackFlow
+            </h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Completa este formulario y nuestro equipo se pondrá en contacto contigo en las próximas 24 horas.
+            </p>
+        </div>
+
+        <!-- Form Container -->
+        <div class="bg-white border border-gray-200 rounded-lg shadow-sm p-8 md:p-12">
+            <!-- Form Success Message -->
+            <div id="form-success" role="status" class="hidden mb-8 p-4 bg-green-50 border border-green-200 rounded-lg">
+                <div class="flex items-center gap-3">
+                    <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <div>
+                        <h3 class="font-semibold text-green-800">¡Gracias! Tu solicitud fue enviada correctamente.</h3>
+                        <p class="text-green-700 text-sm">Nuestro equipo se pondrá en contacto contigo pronto.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Application Form -->
+            <form id="application-form" name="application-form" novalidate class="space-y-8">
+                
+                <!-- Fieldset 1: Datos Personales de Contacto -->
+                <fieldset class="space-y-6 pb-8 border-b border-gray-200">
+                    <legend class="text-2xl font-semibold text-gray-900 mb-4">Datos Personales de Contacto</legend>
+                    
+                    <!-- Nombre del Contacto -->
+                    <div>
+                        <label for="contact_name" class="block text-sm font-medium text-gray-900 mb-2">
+                            Nombre del Contacto <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                        <input 
+                            type="text" 
+                            id="contact_name" 
+                            name="contact_name" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                            placeholder="Juan Pérez"
+                            aria-describedby="error-contact_name"
+                        />
+                        <p id="error-contact_name" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+
+                    <!-- Email del Contacto -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-900 mb-2">
+                            Email del Contacto <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                            placeholder="juan@empresa.com"
+                            aria-describedby="error-email"
+                        />
+                        <p id="error-email" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+
+                    <!-- Teléfono -->
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-900 mb-2">
+                            Teléfono <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                        <input 
+                            type="tel" 
+                            id="phone" 
+                            name="phone" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                            placeholder="+34 912 34 56 78 o (213) 555-6789"
+                            aria-describedby="error-phone"
+                        />
+                        <p id="error-phone" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+                </fieldset>
+
+                <!-- Fieldset 2: Datos de la Empresa -->
+                <fieldset class="space-y-6 pb-8 border-b border-gray-200">
+                    <legend class="text-2xl font-semibold text-gray-900 mb-4">Datos de la Empresa</legend>
+                    
+                    <!-- Nombre de la Empresa/Marca -->
+                    <div>
+                        <label for="company_name" class="block text-sm font-medium text-gray-900 mb-2">
+                            Nombre de la Empresa/Marca <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                        <input 
+                            type="text" 
+                            id="company_name" 
+                            name="company_name" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                            placeholder="Mi Tienda Online"
+                            aria-describedby="error-company_name"
+                        />
+                        <p id="error-company_name" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+
+                    <!-- País de Operación -->
+                    <div>
+                        <label for="country" class="block text-sm font-medium text-gray-900 mb-2">
+                            País de Operación <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                        <select 
+                            id="country" 
+                            name="country" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition bg-white"
+                            aria-describedby="error-country"
+                        >
+                            <option value="">Selecciona un país</option>
+                            <option value="Estados Unidos">Estados Unidos</option>
+                            <option value="España">España</option>
+                        </select>
+                        <p id="error-country" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+
+                    <!-- Sector de E-commerce -->
+                    <div>
+                        <label for="ecommerce_sector" class="block text-sm font-medium text-gray-900 mb-2">
+                            Sector de E-commerce <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                        <select 
+                            id="ecommerce_sector" 
+                            name="ecommerce_sector" 
+                            required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition bg-white"
+                            aria-describedby="error-ecommerce_sector"
+                        >
+                            <option value="">Selecciona tu sector</option>
+                            <option value="Moda">Moda</option>
+                            <option value="Electrónica">Electrónica</option>
+                            <option value="Libros">Libros</option>
+                            <option value="Alimentos">Alimentos</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                        <p id="error-ecommerce_sector" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+                </fieldset>
+
+                <!-- Fieldset 3: Volumen y Necesidades -->
+                <fieldset class="space-y-6 pb-8 border-b border-gray-200">
+                    <legend class="text-2xl font-semibold text-gray-900 mb-4">Volumen y Necesidades</legend>
+                    
+                    <!-- Volumen Estimado de Pedidos/Mes -->
+                    <div>
+                        <label for="estimated_volume" class="block text-sm font-medium text-gray-900 mb-2">
+                            Volumen Estimado de Pedidos/Mes
+                        </label>
+                        <input 
+                            type="number" 
+                            id="estimated_volume" 
+                            name="estimated_volume" 
+                            min="1" 
+                            max="100000"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition"
+                            placeholder="500"
+                            aria-describedby="error-estimated_volume"
+                        />
+                        <p class="mt-1 text-xs text-gray-500">Rango: 1 - 100,000 pedidos</p>
+                        <p id="error-estimated_volume" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+
+                    <!-- Descripción de Necesidades -->
+                    <div>
+                        <label for="needs_description" class="block text-sm font-medium text-gray-900 mb-2">
+                            Descripción de Necesidades
+                        </label>
+                        <textarea 
+                            id="needs_description" 
+                            name="needs_description" 
+                            rows="4"
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition resize-none"
+                            placeholder="Cuéntanos sobre tus necesidades logísticas, volumen, productos especiales, etc."
+                            aria-describedby="error-needs_description"
+                        ></textarea>
+                        <p id="error-needs_description" role="alert" class="mt-2 text-sm text-red-600 hidden"></p>
+                    </div>
+                </fieldset>
+
+                <!-- Fieldset 4: Términos y Condiciones -->
+                <fieldset class="space-y-4">
+                    <legend class="text-2xl font-semibold text-gray-900 mb-4">Términos y Condiciones</legend>
+                    
+                    <!-- Accept Terms Checkbox -->
+                    <div class="flex items-start gap-3">
+                        <input 
+                            type="checkbox" 
+                            id="accept_terms" 
+                            name="accept_terms" 
+                            required 
+                            class="w-5 h-5 mt-1 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent cursor-pointer"
+                            aria-describedby="error-accept_terms"
+                        />
+                        <label for="accept_terms" class="text-sm text-gray-700 cursor-pointer">
+                            Acepto los <a href="#" class="text-blue-600 hover:text-blue-700 underline">Términos y Condiciones</a> y la <a href="#" class="text-blue-600 hover:text-blue-700 underline">Política de Privacidad</a> <span class="text-red-600" aria-label="campo obligatorio">*</span>
+                        </label>
+                    </div>
+                    <p id="error-accept_terms" role="alert" class="text-sm text-red-600 hidden"></p>
+                </fieldset>
+
+                <!-- Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-6">
+                    <button 
+                        type="submit" 
+                        class="flex-1 bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                        aria-label="Enviar solicitud de aplicación"
+                    >
+                        Enviar Solicitud
+                    </button>
+                    <button 
+                        type="reset" 
+                        class="flex-1 bg-gray-200 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-300 transition focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2"
+                        aria-label="Limpiar formulario"
+                    >
+                        Limpiar
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Info Section -->
+        <div class="mt-12 bg-blue-50 border border-blue-200 rounded-lg p-6 md:p-8">
+            <h3 class="text-lg font-semibold text-gray-900 mb-3">¿Tienes dudas?</h3>
+            <p class="text-gray-700 mb-3">
+                Si tienes preguntas sobre nuestros servicios o necesitas información adicional, ponte en contacto con nosotros:
+            </p>
+            <ul class="space-y-2 text-gray-700">
+                <li>📧 <a href="mailto:contacto@trackflow.com" class="text-blue-600 hover:text-blue-700 underline">contacto@trackflow.com</a></li>
+                <li>📞 Disponible en Los Ángeles y Zaragoza</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-4 sm:px-6 lg:px-8 mt-16" role="contentinfo">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <!-- Información General -->
+            <div>
+                <div class="flex items-center space-x-2 mb-4">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold">T</span>
+                    </div>
+                    <span class="text-lg font-bold text-white">TrackFlow</span>
+                </div>
+                <p class="text-sm text-gray-400">
+                    Solución integral de logística de última milla para e-commerce en Estados Unidos y España.
+                </p>
+            </div>
+
+            <!-- Enlaces Rápidos -->
+            <div>
+                <h3 class="font-semibold text-white mb-4">Enlaces Rápidos</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="index.html" class="text-gray-400 hover:text-blue-400 transition">Inicio</a></li>
+                    <li><a href="index.html#caracteristicas" class="text-gray-400 hover:text-blue-400 transition">Características</a></li>
+                    <li><a href="index.html#beneficios" class="text-gray-400 hover:text-blue-400 transition">Beneficios</a></li>
+                    <li><a href="index.html#comoFunciona" class="text-gray-400 hover:text-blue-400 transition">Cómo Funciona</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacto -->
+            <div>
+                <h3 class="font-semibold text-white mb-4">Contacto</h3>
+                <ul class="space-y-2 text-sm">
+                    <li>
+                        <a href="mailto:contacto@trackflow.com" class="text-gray-400 hover:text-blue-400 transition">
+                            contacto@trackflow.com
+                        </a>
+                    </li>
+                    <li class="text-gray-400">
+                        📍 Los Ángeles, CA · Zaragoza, ES
+                    </li>
+                    <li class="text-gray-400">
+                        Fundada en 2009
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+            <p>&copy; 2026 TrackFlow. Todos los derechos reservados. | <a href="#" class="text-gray-400 hover:text-blue-400 transition">Privacidad</a> | <a href="#" class="text-gray-400 hover:text-blue-400 transition">Términos</a></p>
+        </div>
+    </footer>
+
+    <!-- Validation Script -->
+    <script src="validation.js"></script>
+</body>
+</html>
